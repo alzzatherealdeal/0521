@@ -1,0 +1,6 @@
+{
+  "name": "3개국어 번역 및 음성 가이드",
+  "description": "한국어 입력을 영어, 일본어, 중국어로 자연스럽게 번역하고 각각 목소리로 들어볼 수 있는 오디오 재생 바를 제공하는 스마트 AI 번역 가이드입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
